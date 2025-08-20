@@ -1,0 +1,2 @@
+# Magic-square
+A game
